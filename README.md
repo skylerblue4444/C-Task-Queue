@@ -1,0 +1,1 @@
+# C-Task-Queue\n\n## Overview\nEnterprise-grade task queue implementation in C.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/C-Task-Queue.git\ncd C-Task-Queue\n# Build instructions depend on the language\n```\n

@@ -1,0 +1,1 @@
+all:\n\tgcc main.c -o service\n
